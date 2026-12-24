@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Aung Kyaw Soe
 
-<!--
-**AungKyawSoe1m/AungKyawSoe1m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Web Developer and Web Design Instructor based in Naypyidaw, Myanmar. I build responsive, user-centric websites and web applications, and I teach beginners web design and development through practical, project-based lessons.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Front end:** React.js, JavaScript, Tailwind CSS, Bootstrap, HTML5, CSS3, jQuery, Vite
+- **Back end:** PHP (OOP & PDO), REST APIs
+- **Databases:** MySQL, MongoDB
+- **Tools:** Git, GitHub, Apache, cPanel
+
+## Featured Projects
+
+- [NexaFit — Next Gen Fitness Club](https://github.com/AungKyawSoe1m/NexaFit-Next-Gen-Fitness-Club) — Modern, responsive Bootstrap 5 gym template with two color themes.
+- [NovaTech IT Template](https://github.com/AungKyawSoe1m/novatech-it-template) — Responsive HTML5 template for IT services and creative agencies.
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/aungkyawsoe1m/
+- TikTok: https://www.tiktok.com/@aungkyawsoe1m
